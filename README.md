@@ -1,2 +1,3 @@
 # bytedesk-jitsi
-bytedesk jitsi docker in one
+
+bytedesk jitsi docker image
